@@ -1,0 +1,24 @@
+
+
+.country{
+    border: 2px solid salmon;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.country-visited{
+    background-color: aquamarine;
+}
+
+.d-flex{
+    display: flex;
+    gap: 20px;
+}
+
+.visited-countries img{
+    width: 150px;
+    height: auto;
+    object-fit: cover;
+    margin-right: 20px;
+}
